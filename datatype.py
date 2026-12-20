@@ -26,8 +26,10 @@ print(type(st))
 #boolen .... its gives only true and false 
 
 x = True
+y = True
 z = False
 r = 'True'
 print(type(x))
 print(type(r))
+print(type(y))
 
