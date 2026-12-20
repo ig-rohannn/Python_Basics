@@ -1,11 +1,9 @@
 name = "rohan" 
-surname="Gandhi"
-surname_b="Prajapat"
+surname="Prajapat"
 age = 21
 
 print(name)
 print(surname)
-print(surname_b)
 print(name,age)
 print("hello my name is",name,"my age is",age)
 
