@@ -1,4 +1,4 @@
-#for loop
+#for loop .... range function
 
 a = range(1,21,1)
 
@@ -17,3 +17,6 @@ for i in range (7,71,7):
 n = int(input( "which table you want"))
 for i in range ( n,n*10+1,n):
     print(i)
+
+
+ 
