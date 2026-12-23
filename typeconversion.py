@@ -16,4 +16,6 @@ print(type(c))
 
 
 d = 12
-print(d/2)
+print(d/2)  # implicit conversion
+
+

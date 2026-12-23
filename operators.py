@@ -49,4 +49,6 @@ print(100 > 50 and 12==12 )  #and opretor
 
 print(12 != 12 or 14==12 or 10>5) #or opration
 
-print(not 12 ==12)
+print(not 12 ==12) #not opertor
+
+ 

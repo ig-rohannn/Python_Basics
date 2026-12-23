@@ -22,7 +22,7 @@ for i in range(1,11):
 
 s = int(input('enter the num for sum'))
 for i in range(1,s+1):
-    sum = sum + i
+    sum = sum 
     print(f"your sum is {sum}")
   
         
