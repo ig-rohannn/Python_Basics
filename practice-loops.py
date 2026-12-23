@@ -7,3 +7,24 @@ for i in range(a):
 n = int(input("enter ur num"))
 for i in range(n,0,-1):
     print(i)
+
+
+t = int(input(" enter your num for table"))
+for i in range (n,n*10+1,n):
+    print(i)
+
+#one for methode for  table 
+
+m = int ( input('enter your num ')) 
+for i in range(1,11):
+    print (f"{m}*{i}= {m*i}")  
+
+
+s = int(input('enter the num for sum'))
+for i in range(1,s+1):
+    sum = sum + i
+    print(f"your sum is {sum}")
+  
+        
+    
+     
