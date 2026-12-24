@@ -21,9 +21,13 @@ for i in range(1,11):
 
 
 s = int(input('enter the num for sum'))
+fact = 1
 for i in range(1,s+1):
-    sum = sum 
-    print(f"your sum is {sum}")
+    fact = fact * i 
+    print(f"your sum is {fact }")
+
+
+
   
         
     
