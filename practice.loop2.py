@@ -35,9 +35,20 @@ count = 0
 for i in range(1,n+1):
     if  n%i ==0:
         count = count + 1
-
+ 
 if count == 2:
-   print("your num is prime")
-else:
+ 
     print("your num is not prime")
-    
+
+
+
+a = "ROHAN"
+B = ""
+for i in range(len(a)-1,-1,-1):
+     
+     b= b + a[i]
+if b == a:
+    print("your string is pallindrome")
+
+else:
+    print("your string ]is not pallindrome")
